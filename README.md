@@ -2,8 +2,6 @@
 
 Um piano virtual interativo de **3 oitavas (36 teclas)** desenvolvido com HTML5, CSS3 e JavaScript puro (Vanilla JS). O projeto simula a experiência de um piano real no navegador, contando com polifonia, suporte completo ao teclado físico, guia visual de atalhos e layout responsivo adaptado para desktops, tablets e smartphones.
 
-![Preview do Piano Virtual](./preview.png)
-> *Dica: Salve a captura de tela do projeto como `preview.png` na raiz do repositório para exibi-la aqui.*
 
 ---
 
